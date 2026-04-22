@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="个人自我介绍与作品集" />
+    <title>你的名字 · 自我介绍</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#top" aria-label="返回顶部">
+          <span class="brand__mark" aria-hidden="true">◎</span>
+          <span class="brand__text" id="brandName">你的名字</span>
+        </a>
+
+        <nav class="nav" aria-label="主导航">
+          <a href="#about">介绍</a>
+          <a href="#fit">能力</a>
+          <a href="#works">作品</a>
+          <a href="#projects">项目</a>
+          <a href="#experience">经历</a>
+          <a href="#contact">联系</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <button class="btn btn--ghost" id="themeToggle" type="button" aria-label="切换主题">
+            <span class="btn__icon" aria-hidden="true">◐</span>
+            <span class="btn__text">主题</span>
+          </button>
+          <a class="btn" id="resumeBtn" href="#" target="_blank" rel="noreferrer">查看简历</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="badge" id="heroBadge">求职中 · 目标岗位</p>
+            <h1 class="hero__title">
+              <span class="hero__name" id="heroName">你的名字</span>
+              <span class="hero__subtitle" id="heroSubtitle">一句话自我定位（做什么 + 擅长什么 + 价值）</span>
+            </h1>
+            <p class="hero__desc" id="heroDesc"></p>
+
+            <div class="hero__cta">
+              <a class="btn btn--primary" href="#projects">看项目亮点</a>
+              <a class="btn btn--ghost" href="#contact">联系我</a>
+            </div>
+
+            <ul class="chips" id="heroChips" aria-label="关键词">
+              <!-- JS render -->
+            </ul>
+          </div>
+
+          <div class="hero__art" aria-label="插画头像区域">
+            <div class="heroPhotos" aria-label="个人照片">
+              <figure class="heroPhoto heroPhoto--1">
+                <img class="heroPhoto__img" src="./assets/photo_1.jpg" alt="黄馨怡照片 1" loading="lazy" />
+              </figure>
+              <figure class="heroPhoto heroPhoto--2">
+                <img class="heroPhoto__img" src="./assets/photo_2.jpg" alt="黄馨怡照片 2" loading="lazy" />
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section__head">
+            <h2>自我介绍</h2>
+            <p class="muted" id="aboutLead">用 1–2 句话概括你的背景（学校/年限/方向/优势）。</p>
+          </div>
+
+          <div class="cards cards--3" id="aboutCards" aria-label="亮点概览">
+            <!-- JS render -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="fit">
+        <div class="container">
+          <div class="section__head">
+            <h2>能力与方法</h2>
+            <p class="muted">我更偏“把事情做成”：理解边界 → 设计流程 → 用数据复盘迭代。</p>
+          </div>
+          <div class="fit" id="fitGrid" aria-label="JD匹配要点">
+            <!-- JS render -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="works">
+        <div class="container">
+          <div class="section__head">
+            <h2>AIGC 作品</h2>
+            <p class="muted">真人短剧、二创、实验作品（封面展示 + 外链播放）。</p>
+          </div>
+
+          <div class="works" id="worksGrid" aria-label="作品列表">
+            <!-- JS render -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="projects">
+        <div class="container">
+          <div class="section__head">
+            <h2>项目精选</h2>
+            <p class="muted">精选项目与关键产出。</p>
+          </div>
+
+          <div class="grid" id="projectGrid" aria-label="项目列表">
+            <!-- JS render -->
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="container">
+          <div class="section__head">
+            <h2>经历</h2>
+            <p class="muted">实习与相关经历（按时间线）。</p>
+          </div>
+
+          <ol class="timeline" id="timeline" aria-label="经历时间线">
+            <!-- JS render -->
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact">
+        <div class="container">
+          <div class="section__head">
+            <h2>联系</h2>
+            <p class="muted">欢迎交流与合作。</p>
+          </div>
+
+          <div class="contact">
+            <div class="contact__card">
+              <h3 class="contact__title">欢迎联系我</h3>
+              <p class="contact__desc" id="contactDesc">如果你觉得我适合 XX 岗位，欢迎通过下面方式联系我。</p>
+              <div class="contact__links" id="contactLinks">
+                <!-- JS render -->
+              </div>
+            </div>
+
+            <div class="contact__card">
+              <h3 class="contact__title">也可以看看</h3>
+              <p class="contact__desc muted">外部链接（精简）。</p>
+              <div class="contact__links" id="moreLinks">
+                <!-- JS render -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="hobbies">
+        <div class="container">
+          <div class="section__head">
+            <h2>兴趣爱好</h2>
+            <p class="muted">灵感来源与日常输入。</p>
+          </div>
+          <ul class="chips" id="hobbyChips" aria-label="兴趣爱好">
+            <!-- JS render -->
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="muted">
+          © <span id="year"></span> <span id="footerName">你的名字</span> · Made with HTML/CSS/JS
+        </p>
+        <a class="muted" href="#top">回到顶部 ↑</a>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
